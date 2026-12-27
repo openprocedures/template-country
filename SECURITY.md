@@ -2,17 +2,19 @@
 
 ## Scope
 
-This policy covers the country template and the local runtime it ships: airlock sanitization, salt handling, client isolation, draft writing, and audit logs.
+This policy covers the public country template and the local runtime it ships: airlock sanitization, salt handling, client isolation, draft writing, and audit logs.
 
 The template is draft-only. It has no submission interface to any administration.
 
 ## Supported versions
 
-The current default branch is the supported version of the template. Country repositories created from it should apply security fixes promptly.
+The current default branch, `main`, is the supported version of the template. After tagged releases begin, the latest release line is supported. Country repositories created from the template should apply security fixes promptly.
 
 ## How to report a vulnerability
 
-Report security issues privately to the repository maintainers through GitHub private vulnerability reporting if it is enabled, or by contacting the organization owners through a private channel they publish.
+Report security issues privately. Do not open a public issue, discussion, or pull request for an unfixed vulnerability.
+
+Preferred channel: GitHub private vulnerability reporting on this repository.
 
 Include:
 
@@ -27,8 +29,6 @@ Do not include:
 - A live local salt
 - Secrets, tokens, or credentials
 
-Do not open a public issue for an unfixed vulnerability that would expose personal data or a salt.
-
 ## What we treat as security-sensitive
 
 - Any path that can read or write outside `workspace/clients/<sha256_id>/`
@@ -36,6 +36,11 @@ Do not open a public issue for an unfixed vulnerability that would expose person
 - Any network call from the airlock or procedure scaffolding
 - Any tool that can submit a filing or perform an irreversible external action
 - Any weakening of schema validation or audit requirements
+- Any workflow that executes untrusted fork code with write tokens or secrets
+
+## Repository protections
+
+This public repository uses secret scanning, push protection, Dependabot alerts and security updates, private vulnerability reporting, read-only default workflow tokens, and approval for first-time external contributor workflow runs. Details and the matching settings for new country repositories are in [docs/REPOSITORY_SETTINGS.md](docs/REPOSITORY_SETTINGS.md).
 
 ## Local operator duties
 
@@ -43,6 +48,7 @@ Do not open a public issue for an unfixed vulnerability that would expose person
 - Restrict filesystem access to `workspace/`
 - Keep token maps inside the active client workspace
 - Review drafts before any human filing step
+- Never commit real client data
 
 ## Disclosure
 

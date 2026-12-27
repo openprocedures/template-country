@@ -18,7 +18,8 @@ This file maps the repository for language-model context windows. Prefer the lis
 - README.md: template purpose, guarantees, instantiation steps.
 - TEMPLATE.md: maintainer checklist for creating a country repository.
 - docs/USER.md: professional-user guide.
-- CONTRIBUTING.md, GOVERNANCE.md, SECURITY.md, CODE_OF_CONDUCT.md.
+- CONTRIBUTING.md, GOVERNANCE.md, SECURITY.md, SUPPORT.md, CODE_OF_CONDUCT.md.
+- docs/REPOSITORY_SETTINGS.md: applied public-repository settings and the same settings for new country repositories.
 
 ## Compliance drafts
 
@@ -57,7 +58,8 @@ These are country-neutral draft templates pending professional review in the tar
 - tests/: unit tests and end-to-end core flow.
 - tests/cases/: synthetic cases.
 - scripts/conformance_hook.py: local hook. openprocedures/conformance is not wired yet.
-- .github/workflows/: CI and conformance hook.
+- .github/workflows/: CI, conformance hook, CodeQL, and dependency review. Required check names are "Template checks and local conformance hook" and "Local conformance hook (Phase 2 suite not wired)".
+- .github/CODEOWNERS, ISSUE_TEMPLATE, PULL_REQUEST_TEMPLATE.md, dependabot.yml.
 
 ## Safety limits
 

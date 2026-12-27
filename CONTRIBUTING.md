@@ -1,6 +1,18 @@
 # Contributing
 
-Thank you for helping improve the OpenProcedures country template or a country repository created from it.
+This is a public open-source project. Contributions are welcome when they keep the template country-neutral, draft-only, and safe for professional users.
+
+## Before you start
+
+Read:
+
+- [AGENTS.md](AGENTS.md) for the agent safety contract
+- [GOVERNANCE.md](GOVERNANCE.md) for roles, review, and merge rules
+- [SECURITY.md](SECURITY.md) for private vulnerability reports
+- [SUPPORT.md](SUPPORT.md) for questions that are not bugs
+- [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
+
+Do not put real client data, live identifiers, salts, secrets, or credentials in an issue, discussion, pull request, fixture, log, or screenshot.
 
 ## What to contribute
 
@@ -11,6 +23,7 @@ Useful contributions include:
 - Additional synthetic edge cases
 - Corrections that keep the template country-neutral
 - Reports of places where a placeholder could be mistaken for an implemented procedure
+- CI, documentation, or collaboration improvements that do not weaken safety checks
 
 Do not contribute:
 
@@ -18,17 +31,41 @@ Do not contribute:
 - Invented legal rules presented as verified
 - Submission, signature, or administration-login tools
 - Empty documentation files
+- Weakened tests, skipped safety checks, or unverified normative claims
 
-## How to propose a change
+## Fork-based workflow
 
-1. Open an issue that describes the problem or the proposed improvement. Do not include personal data.
-2. Create a branch and keep the change focused.
-3. Preserve draft-only mode, airlock-first ingestion, salted hashing, client isolation, and the audit trail.
-4. Add or update tests when behavior changes.
-5. Run `python -m pip install -r requirements.txt`, `python -m pytest`, and `python scripts/conformance_hook.py`.
-6. Open a pull request that explains the change, the safety impact, and the test evidence.
+External contributors work from a fork:
 
-## Review expectations
+1. Fork `openprocedures/template-country`.
+2. Create a focused branch on the fork.
+3. Open an issue first when the change is more than a trivial documentation fix. Use the issue forms. Do not include personal data.
+4. Keep draft-only mode, airlock-first ingestion, salted hashing, client isolation, and the audit trail unchanged.
+5. Add or update tests when behavior changes.
+6. Run `python -m pip install -r requirements.txt`, `python -m pytest`, and `python scripts/conformance_hook.py`.
+7. Open a pull request against `main` and complete the pull request template.
+
+Maintainers with write access may use a branch on this repository. `main` accepts changes only through pull requests.
+
+First-time contributors from a fork may need a maintainer to approve workflow runs before CI starts. That approval is a repository setting, not a reason to skip checks.
+
+## AI-assisted contributions
+
+AI tools may help draft code or documentation. The human contributor remains responsible for the result.
+
+- Review every generated change before opening a pull request.
+- Do not paste real client data, salts, or secrets into an AI tool.
+- Do not submit generated legal rules as verified.
+- Say in the pull request if AI assistance was used for a substantial part of the change.
+- Follow `AGENTS.md`: draft-only, airlock first, no invented verified rules.
+
+## Review and merge
+
+A pull request to `main` must:
+
+- Pass the required checks `Template checks and local conformance hook` and `Local conformance hook (Phase 2 suite not wired)`
+- Have review conversations resolved
+- Receive a recorded review before merge
 
 Reviewers check that:
 
@@ -37,8 +74,9 @@ Reviewers check that:
 - Documentation remains complete and honest about scaffold status
 - Tests still reject path escape and still require the audit fields
 - Normative metadata is not marked verified without a documented local review
+- No real client data or salt is present
 
-A review must be recorded before merge.
+Maintainers merge. Contributors do not merge their own unreviewed work to `main`.
 
 ## Style
 
@@ -46,4 +84,4 @@ Python logic is organized as classes with static functions. Prefer that shape ov
 
 ## Country repositories
 
-If you maintain a country repository created from this template, keep the shared topology. Localize patterns, documentation language, and verified rules in that repository. Send template-level fixes back here so every jurisdiction inherits them.
+If you maintain a country repository created from this template, keep the shared topology and apply the repository settings in [docs/REPOSITORY_SETTINGS.md](docs/REPOSITORY_SETTINGS.md). Localize patterns, documentation language, and verified rules in that repository. Send template-level fixes back here so every jurisdiction inherits them.

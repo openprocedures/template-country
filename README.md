@@ -1,6 +1,6 @@
 # OpenProcedures country template
 
-This repository is the official template for a new OpenProcedures country repository. Local maintainers copy it to start a jurisdiction such as a future `openprocedures/<country_code>` repository. The layout, agent contract, airlock, client isolation, and audit trail are shared so that a person or agent who can navigate one country repository can navigate the next.
+This repository is the official public template for a new OpenProcedures country repository. Local maintainers copy it to start a jurisdiction such as a future `openprocedures/<country_code>` repository. The layout, agent contract, airlock, client isolation, and audit trail are shared so that a person or agent who can navigate one country repository can navigate the next.
 
 **This template contains no implemented procedures.** The folder `procedures/example/` is a scaffold placeholder. It does not calculate tax, contributions, or any other legal result.
 
@@ -26,8 +26,8 @@ This repository is the official template for a new OpenProcedures country reposi
 AGENTS.md  SKILL.md  llms.txt  manifest.json
 LICENSE
 README.md  TEMPLATE.md
-CONTRIBUTING.md  GOVERNANCE.md  SECURITY.md  CODE_OF_CONDUCT.md
-docs/USER.md
+CONTRIBUTING.md  GOVERNANCE.md  SECURITY.md  SUPPORT.md  CODE_OF_CONDUCT.md
+docs/USER.md  docs/REPOSITORY_SETTINGS.md
 .well-known/mcp.json
 compliance/                  draft templates, country-neutral
 procedures/
@@ -49,15 +49,17 @@ normative/                   unverified registry + non-networking check stub
 3. Depend on the canonical schemas from `openprocedures/core` when they are published. Until then, keep local schemas marked as temporary copies.
 4. Implement each priority procedure with deterministic rules in `rules.yaml`, human documentation in `PROCEDURE.md`, and agent instructions in `SKILL.md`. Keep calculation logic separate from the agent interface.
 5. Keep draft-only mode, airlock-first ingestion, salted hashing, client isolation, and the audit trail unchanged.
-6. Run `python -m pytest` and `python scripts/conformance_hook.py` before asking for review.
+6. Apply the public collaboration and security settings in [docs/REPOSITORY_SETTINGS.md](docs/REPOSITORY_SETTINGS.md).
+7. Run `python -m pytest` and `python scripts/conformance_hook.py` before asking for review.
 
 ## Who reads which document
 
 | Reader | Start here |
 | --- | --- |
 | Agent | [AGENTS.md](AGENTS.md), [SKILL.md](SKILL.md), [llms.txt](llms.txt), [manifest.json](manifest.json) |
-| Maintainer | [TEMPLATE.md](TEMPLATE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md) |
+| Maintainer | [TEMPLATE.md](TEMPLATE.md), [CONTRIBUTING.md](CONTRIBUTING.md), [GOVERNANCE.md](GOVERNANCE.md), [docs/REPOSITORY_SETTINGS.md](docs/REPOSITORY_SETTINGS.md) |
 | Professional user | [docs/USER.md](docs/USER.md), [compliance/](compliance/) |
+| Support question | [SUPPORT.md](SUPPORT.md) |
 | Security report | [SECURITY.md](SECURITY.md) |
 
 ## License

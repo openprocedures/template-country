@@ -8,6 +8,8 @@ Use this checklist to turn `openprocedures/template-country` into a country repo
 2. Keep the directory topology. Agents and reviewers rely on the same paths in every country repository.
 3. Keep `LICENSE` as the full MIT text unless the organization later publishes a different license decision for that country repository. This template itself stays MIT.
 4. Keep `workspace/` git-ignored except for `workspace/clients/.gitkeep`.
+5. Apply the repository settings in [docs/REPOSITORY_SETTINGS.md](docs/REPOSITORY_SETTINGS.md): public collaboration features, `main` branch protection, required CI check names, secret scanning, Dependabot, private vulnerability reporting, read-only workflow tokens, and approval for first-time external contributor workflow runs.
+6. Update `.github/CODEOWNERS` to the country maintainers.
 
 ## 2. Replace placeholders
 
@@ -103,6 +105,8 @@ The files in `compliance/` are country-neutral draft templates. Before a firm fi
 - [ ] `python -m pytest` passes
 - [ ] `python scripts/conformance_hook.py` passes
 - [ ] Documentation listed in the country-template issue remains complete
+- [ ] Repository settings in `docs/REPOSITORY_SETTINGS.md` are applied on the new country repository
+- [ ] Required CI checks still run on every pull request to `main`
 
 ## 11. What not to add
 

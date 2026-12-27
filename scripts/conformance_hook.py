@@ -34,7 +34,9 @@ class ConformanceHook:
         "GOVERNANCE.md",
         "SECURITY.md",
         "CODE_OF_CONDUCT.md",
+        "SUPPORT.md",
         "docs/USER.md",
+        "docs/REPOSITORY_SETTINGS.md",
         "manifest.json",
         ".well-known/mcp.json",
     )
