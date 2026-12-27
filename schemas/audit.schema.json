@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openprocedures.local/template-country/schemas/audit.schema.json",
+  "title": "Temporary local audit block shape",
+  "description": "TEMPORARY local copy of the expected audit traceability shape. The canonical schema lives in openprocedures/core. This file is not a published core schema.",
+  "x_schema_status": "temporary_local_copy",
+  "x_canonical_source": "openprocedures/core",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "input_hash",
+    "rules_version",
+    "output_hash",
+    "verification_timestamp",
+    "human_review_checklist"
+  ],
+  "properties": {
+    "input_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "rules_version": { "type": "string", "minLength": 1 },
+    "output_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "verification_timestamp": { "type": "string", "minLength": 1 },
+    "human_review_checklist": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 5,
+      "items": { "type": "string", "minLength": 1 }
+    }
+  }
+}

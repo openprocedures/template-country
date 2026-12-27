@@ -1,0 +1,68 @@
+# OpenProcedures template-country
+
+> Country-neutral template for a new OpenProcedures jurisdiction repository.
+> Draft-only. Local airlock first. No implemented procedures. MIT license.
+
+This file maps the repository for language-model context windows. Prefer the listed files over searching the whole tree.
+
+## Contract and discovery
+
+- AGENTS.md: operational contract. First directive is draft-only.
+- SKILL.md: root execution protocol.
+- manifest.json: placeholder jurisdiction, DRAFT_ONLY, airlock_required, pii_retention ZERO, unverified normative status, audit requirements, HTTP 422/402 protocol fields with the external capability disabled.
+- .well-known/mcp.json: MCP discovery descriptor. No submission tools.
+- LICENSE: full MIT license text.
+
+## Humans
+
+- README.md: template purpose, guarantees, instantiation steps.
+- TEMPLATE.md: maintainer checklist for creating a country repository.
+- docs/USER.md: professional-user guide.
+- CONTRIBUTING.md, GOVERNANCE.md, SECURITY.md, CODE_OF_CONDUCT.md.
+
+## Compliance drafts
+
+- compliance/README.md
+- compliance/01_record_of_processing_activities.md
+- compliance/02_staff_good_practices.md
+- compliance/03_ai_transparency_notice.md
+- compliance/04_draft_only_and_signature_policy.md
+
+These are country-neutral draft templates pending professional review in the target jurisdiction.
+
+## Procedures
+
+- procedures/README.md: catalog rules.
+- procedures/example/: placeholder procedure. Required files are PROCEDURE.md, SKILL.md, rules.yaml, input.schema.json, output.schema.json, examples/.
+- procedures/later-phase/: reserved unimplemented slot.
+
+## Local runtime
+
+- airlock/sanitizer.py: local sanitizer class.
+- airlock/patterns.yaml: example patterns a country must replace.
+- airlock/workspace.py: sha256(<local_tax_id> + local_salt) isolation.
+- airlock/audit.py: traceability block and JSONL writer.
+- airlock/salt.py: local salt loader.
+- airlock/vault_policy.json: retention rules. Contains no salt.
+- runtime/pipeline.py: draft-only core flow.
+- schemas/: temporary local copies of expected core shapes. Not published core schemas.
+
+## Normative
+
+- normative/registry.json: unverified placeholder.
+- normative/scripts/check_normative_updates.py: non-networking stub.
+
+## Tests and CI
+
+- tests/: unit tests and end-to-end core flow.
+- tests/cases/: synthetic cases.
+- scripts/conformance_hook.py: local hook. openprocedures/conformance is not wired yet.
+- .github/workflows/: CI and conformance hook.
+
+## Safety limits
+
+- No filing submission.
+- No network access from the airlock or procedure scaffolding.
+- No committed salt.
+- No invented verified legal rules.
+- Placeholder procedures do not calculate.

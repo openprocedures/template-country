@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openprocedures.local/template-country/schemas/business_context.schema.json",
+  "title": "Temporary local business context shape",
+  "description": "TEMPORARY local copy of the expected business-context shape. The canonical schema lives in openprocedures/core. This file is not a published core schema and must be replaced by the core dependency when that schema is available.",
+  "x_schema_status": "temporary_local_copy",
+  "x_canonical_source": "openprocedures/core",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_status",
+    "canonical_source",
+    "client_workspace",
+    "anonymized",
+    "profile"
+  ],
+  "properties": {
+    "schema_status": { "const": "temporary_local_copy" },
+    "canonical_source": { "const": "openprocedures/core" },
+    "client_workspace": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "anonymized": { "const": true },
+    "profile": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["local_tax_id_token"],
+      "properties": {
+        "local_tax_id_token": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

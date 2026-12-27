@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openprocedures.local/template-country/procedures/example/output.schema.json",
+  "title": "Placeholder example procedure output",
+  "description": "TEMPORARY local schema for the template placeholder draft. Canonical audit structure is intended to come from openprocedures/core. This file is not a published core schema.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "procedure_id",
+    "status",
+    "execution_mode",
+    "legal_validity",
+    "calculation_performed",
+    "submission_attempted",
+    "client_workspace",
+    "anonymized_input",
+    "normative_warning",
+    "message",
+    "audit"
+  ],
+  "properties": {
+    "procedure_id": { "const": "template.example.placeholder" },
+    "status": { "const": "placeholder" },
+    "execution_mode": { "const": "DRAFT_ONLY" },
+    "legal_validity": { "const": "unverified" },
+    "calculation_performed": { "const": false },
+    "submission_attempted": { "const": false },
+    "client_workspace": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "anonymized_input": { "type": "object" },
+    "normative_warning": {
+      "type": ["object", "null"]
+    },
+    "message": { "type": "string", "minLength": 1 },
+    "audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "input_hash",
+        "rules_version",
+        "output_hash",
+        "verification_timestamp",
+        "human_review_checklist"
+      ],
+      "properties": {
+        "input_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "rules_version": { "type": "string", "minLength": 1 },
+        "output_hash": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+        "verification_timestamp": { "type": "string", "minLength": 1 },
+        "human_review_checklist": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 5,
+          "items": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

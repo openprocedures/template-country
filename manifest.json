@@ -1,0 +1,70 @@
+{
+  "schema_version": "1.0.0",
+  "jurisdiction": {
+    "country_code": "<country_code>",
+    "name": "<jurisdiction>",
+    "sub_jurisdictions_supported": [],
+    "sub_jurisdictions_roadmap": []
+  },
+  "repository": {
+    "id": "openprocedures/template-country",
+    "license": "MIT",
+    "execution_mode": "DRAFT_ONLY",
+    "airlock_required": true,
+    "pii_retention": "ZERO",
+    "template": true
+  },
+  "normative_status": {
+    "normative_version": null,
+    "last_verified_source_id": null,
+    "last_verified_date": null,
+    "effective_from": null,
+    "effective_to": null,
+    "verification_state": "unverified",
+    "liability_backed": false
+  },
+  "capabilities": {
+    "local_oss_procedures": [
+      {
+        "id": "template.example.placeholder",
+        "path": "procedures/example",
+        "status": "placeholder",
+        "deterministic": false,
+        "calculation_implemented": false
+      }
+    ],
+    "later_phase_slots": [
+      {
+        "id": "template.later_phase.reserved",
+        "path": "procedures/later-phase",
+        "status": "placeholder",
+        "implemented": false
+      }
+    ],
+    "paid_extensions_x402": {
+      "enabled": false,
+      "preflight_required": true,
+      "preflight_http_status": 422,
+      "payment_required_http_status": 402,
+      "endpoint": null,
+      "services": [],
+      "notes": "Protocol fields reserved for a country repository. This template implements no external call, no payment flow, and no submission capability. Any future external call requires an HTTP 422 preflight before an HTTP 402 payment-required exchange."
+    }
+  },
+  "audit_requirements": {
+    "require_input_hash": true,
+    "require_output_hash": true,
+    "require_human_checklist": true,
+    "human_review_checklist_min_items": 3,
+    "human_review_checklist_max_items": 5
+  },
+  "core_dependency": {
+    "repository": "openprocedures/core",
+    "canonical_schemas": [
+      "business_context.schema.json",
+      "audit schema"
+    ],
+    "status": "not_yet_available_to_depend_on",
+    "local_schema_policy": "Local schema files are temporary copies of the expected shape and are not published core schemas."
+  }
+}
