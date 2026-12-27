@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "name": "openprocedures-template-country",
+  "description": "Country-neutral OpenProcedures template. Discovery only. Draft-only local tools. No submission capability.",
+  "repository": "openprocedures/template-country",
+  "execution_mode": "DRAFT_ONLY",
+  "airlock_required": true,
+  "pii_retention": "ZERO",
+  "submission_capability": false,
+  "network_filing_tools": [],
+  "tools": [
+    {
+      "name": "discover_manifest",
+      "description": "Read local manifest.json. Does not execute procedures.",
+      "side_effects": "none"
+    },
+    {
+      "name": "airlock_sanitize",
+      "description": "Anonymize local text, JSON, or CSV with airlock/sanitizer.py. Local only.",
+      "side_effects": "local_token_map_only"
+    },
+    {
+      "name": "validate_procedure_input",
+      "description": "Validate anonymized input against a procedure input.schema.json.",
+      "side_effects": "none"
+    },
+    {
+      "name": "write_placeholder_draft",
+      "description": "Write a local placeholder draft and audit trail inside the active client workspace. Does not calculate legal results and does not submit filings.",
+      "side_effects": "local_client_workspace_only"
+    }
+  ],
+  "forbidden_tools": [
+    "submit_filing",
+    "sign_document",
+    "contact_administration",
+    "pay_external_service"
+  ],
+  "protocol_boundary": {
+    "http_422_preflight_required_before_external_call": true,
+    "http_402_enabled": false,
+    "external_endpoint": null
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "example_placeholder_pipeline",
+  "description": "Synthetic end-to-end case for the template placeholder procedure. No legal calculation is expected.",
+  "local_salt": "template-test-salt-not-for-production",
+  "input_path": "procedures/example/examples/synthetic_input.json",
+  "expect": {
+    "status": "placeholder",
+    "execution_mode": "DRAFT_ONLY",
+    "legal_validity": "unverified",
+    "calculation_performed": false,
+    "submission_attempted": false,
+    "halt_legal_applicability": true
+  }
+}

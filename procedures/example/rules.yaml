@@ -1,0 +1,11 @@
+procedure_id: template.example.placeholder
+status: placeholder
+rules_version: template-placeholder-0
+calculation_implemented: false
+deterministic_legal_result: false
+notes: >
+  This file declares that the example procedure is a scaffold placeholder.
+  It contains no tax rates, deadlines, official identifiers, or calculation
+  rules. A country repository replaces this file only after local maintainers
+  have verified the applicable rules. Do not invent rules here.
+rules: []

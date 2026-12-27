@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "pii_retention": "ZERO",
+  "purpose": "Local retention rules for airlock de-anonymization material. This file contains no salt and no client identifiers.",
+  "salt": {
+    "storage": "local_only",
+    "committed": false,
+    "logged": false,
+    "environment_variable": "OPENPROCEDURES_LOCAL_SALT",
+    "file": ".local_salt",
+    "rotation": "Rotate locally if the salt may have been exposed. Recompute client workspace names after rotation."
+  },
+  "token_map": {
+    "storage": "active_client_workspace_only",
+    "relative_path": "token_map.json",
+    "leave_machine": false,
+    "send_to_model": false,
+    "commit_to_git": false
+  },
+  "raw_identifiers": {
+    "write_to_audit_log": false,
+    "write_to_drafts_for_model_context": false,
+    "send_to_model": false
+  },
+  "workspace": {
+    "root": "workspace/clients/<sha256_id>/",
+    "hash_scheme": "sha256(<local_tax_id> + local_salt)",
+    "cross_client_access": "forbidden"
+  },
+  "review": {
+    "status": "template",
+    "professional_review_required": true
+  }
+}

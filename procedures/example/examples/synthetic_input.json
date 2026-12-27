@@ -1,0 +1,13 @@
+{
+  "procedure_id": "template.example.placeholder",
+  "client_local_tax_id": "SYNTH-TAX-0001",
+  "transaction_date": "2026-01-15",
+  "payload": {
+    "note": "Synthetic scaffold example. No calculation is performed.",
+    "counterparty_name": "PERSON-ALPHA",
+    "contact_email": "alpha@example.test",
+    "bank_account": "SYNTH-ACCT-000001",
+    "phone": "SYNTH-TEL-000001",
+    "address": "ADDR-EXAMPLE-1"
+  }
+}

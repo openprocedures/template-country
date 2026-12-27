@@ -1,0 +1,38 @@
+# Country-neutral example patterns for the local airlock.
+# A country repository MUST replace every pattern with validated local
+# identifier, bank-account, address, phone, and name rules.
+# These examples match only synthetic template data. They are not legal
+# identifier specifications for any jurisdiction.
+
+schema_version: "1.0.0"
+status: template_examples
+replacement_required: true
+notes: >
+  Replace this file when instantiating a country repository. Keep the
+  airlock local and deterministic. Do not add network lookups.
+
+patterns:
+  - name: example_local_tax_id
+    description: Synthetic local tax identifier used only by this template.
+    regex: "SYNTH-TAX-[0-9]{4}"
+    token_prefix: LOCAL_TAX_ID
+  - name: example_bank_account
+    description: Synthetic bank-account token used only by this template.
+    regex: "SYNTH-ACCT-[0-9]{6}"
+    token_prefix: BANK_ACCOUNT
+  - name: example_email
+    description: Generic email address pattern for template tests.
+    regex: "[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}"
+    token_prefix: EMAIL
+  - name: example_phone
+    description: Synthetic phone token used only by this template.
+    regex: "SYNTH-TEL-[0-9]{6}"
+    token_prefix: PHONE
+  - name: example_person_name
+    description: Synthetic person-name token used only by this template.
+    regex: "PERSON-[A-Z]+"
+    token_prefix: PERSON_NAME
+  - name: example_address
+    description: Synthetic address token used only by this template.
+    regex: "ADDR-[A-Z0-9-]+"
+    token_prefix: ADDRESS
