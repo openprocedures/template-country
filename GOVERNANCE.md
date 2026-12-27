@@ -6,6 +6,8 @@ This document describes technical governance for the public `openprocedures/temp
 
 The template exists so that every country repository shares one safe topology: draft-only execution, local airlock, salted client isolation, and an audit trail. Governance keeps that topology stable while local communities maintain their own procedures.
 
+English is the main language of OpenProcedures. This template stays in English. Each country repository uses the main local language of that country. Text written in Catalan is not used.
+
 ## Roles
 
 - **Template maintainers** review changes to this repository, protect the shared contract, and reject changes that weaken draft-only mode, isolation, or audit requirements. The current code owner is `@acrespillo`.

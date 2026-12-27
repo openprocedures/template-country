@@ -93,7 +93,15 @@ Use these files to understand the repository without heuristics:
 - `llms.txt` — repository map
 - `.well-known/mcp.json` — MCP discovery descriptor with no submission capability
 
-## 10. What you must never do
+## 10. Language policy
+
+English is the main language of OpenProcedures. This country-neutral template is written in English.
+
+A country repository uses the main local language of that country for its documentation, templates, and user-facing messages. For example, a country repository whose main local language is Spanish is written entirely in Spanish.
+
+Do not add text written in Catalan to this template or to a country repository created from it.
+
+## 11. What you must never do
 
 - Submit filings or contact an administration.
 - Send raw personal data to a model.

@@ -10,6 +10,7 @@ Use this checklist to turn `openprocedures/template-country` into a country repo
 4. Keep `workspace/` git-ignored except for `workspace/clients/.gitkeep`.
 5. Apply the repository settings in [docs/REPOSITORY_SETTINGS.md](docs/REPOSITORY_SETTINGS.md): public collaboration features, `main` branch protection, required CI check names, secret scanning, Dependabot, private vulnerability reporting, read-only workflow tokens, and approval for first-time external contributor workflow runs.
 6. Update `.github/CODEOWNERS` to the country maintainers.
+7. Translate the country repository's documentation, templates, and user-facing messages into that country's main local language. English is the main language of OpenProcedures and of this template. Do not add text written in Catalan.
 
 ## 2. Replace placeholders
 
@@ -106,6 +107,8 @@ The files in `compliance/` are country-neutral draft templates. Before a firm fi
 - [ ] `python scripts/conformance_hook.py` passes
 - [ ] Documentation listed in the country-template issue remains complete
 - [ ] Repository settings in `docs/REPOSITORY_SETTINGS.md` are applied on the new country repository
+- [ ] Documentation, templates, and messages are in the country's main local language
+- [ ] No text written in Catalan was added
 - [ ] Required CI checks still run on every pull request to `main`
 
 ## 11. What not to add

@@ -4,6 +4,8 @@ This repository is the official public template for a new OpenProcedures country
 
 **This template contains no implemented procedures.** The folder `procedures/example/` is a scaffold placeholder. It does not calculate tax, contributions, or any other legal result.
 
+English is the main language of OpenProcedures, and this country-neutral template is written in English. A country repository created from it uses the main local language of that country for documentation, templates, and messages. Do not add text written in Catalan.
+
 ## Guarantees
 
 - **Local-first and airlock-first.** Client data is anonymized on the local machine before any content can reach a language model or leave the computer. The airlock performs no network access.

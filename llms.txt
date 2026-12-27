@@ -2,6 +2,7 @@
 
 > Country-neutral template for a new OpenProcedures jurisdiction repository.
 > Draft-only. Local airlock first. No implemented procedures. MIT license.
+> English is the main language of this template. Country repositories use the country's main local language. Do not add text written in Catalan.
 
 This file maps the repository for language-model context windows. Prefer the listed files over searching the whole tree.
 

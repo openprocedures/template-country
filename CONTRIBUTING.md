@@ -14,6 +14,14 @@ Read:
 
 Do not put real client data, live identifiers, salts, secrets, or credentials in an issue, discussion, pull request, fixture, log, or screenshot.
 
+## Language policy
+
+English is the main language of OpenProcedures. Write contributions to this country-neutral template in English.
+
+A country repository created from this template uses the main local language of that country. Translate that repository's documentation, templates, and user-facing messages into that language. For example, a country repository whose main local language is Spanish is written entirely in Spanish.
+
+Do not add text written in Catalan.
+
 ## What to contribute
 
 Useful contributions include:
